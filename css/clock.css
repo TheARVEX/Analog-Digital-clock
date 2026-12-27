@@ -1,0 +1,66 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    position: relative;
+}
+@font-face {
+    font-family: 'myDigital';
+    src: url("fonts/digital/digital-7.ttf") format('truetype');
+}
+
+#clock{
+    /*border: 1px solid black;*/
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#clock #clock-analog{
+    width: 350px;
+}
+#clock-face{
+    position: relative;
+    width: 350px;
+}
+.hand{
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform-origin: bottom center;
+}
+
+.hour{
+    width: 7px;
+    height: 90px;
+    background-color: black;
+    margin-left: -3px;
+}
+
+.minute{
+    width: 5px;
+    height: 133px;
+    background-color: black;
+    margin-left: -2px;
+}
+
+.second{
+    width: 2px;
+    height: 155px;
+    background-color: red;
+    margin-left: -1px;
+}
+
+#clock-digital{
+    border: 2px dashed black;
+    background-color: lightgray;
+    padding: 10px;
+    width: 250px;
+    margin: 20px auto;
+    text-align: center;
+    font-family: 'myDigital' ,sans-serif;
+}
+
+
