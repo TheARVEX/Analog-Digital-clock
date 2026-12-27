@@ -1,0 +1,15 @@
+<h2>Analog & Digital Clock</h2>
+
+A simple clock project built with HTML, CSS and JavaScript.
+
+Features
+
+- Analog clock
+- Digital clock
+- Real-time updates
+
+Technologies
+
+- HTML
+- CSS
+- JavaScript
